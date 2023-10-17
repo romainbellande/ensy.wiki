@@ -1,3 +1,5 @@
 * [Home](./Home)
-* [Database](./Database)
-  * [Referendum](./Database:-Referendum)
+* Epics
+  * [Referendum](Referendum)
+  * [Proposal](Proposal)
+  * [Exchange](Exchange)
