@@ -6,6 +6,8 @@ User "0" --> "*" Referendum
 User "0" --> "*" ReferendumVote
 Referendum "0" --> "*" ReferendumVote
 User "0" --> "*" Proposal
+Proposal "0" --> "*" ProposalMessage
+User "0" --> "*" ProposalMessage
 
 class User {
 	string name
@@ -52,5 +54,18 @@ class ReferendumStatus {
 	NotStarter
 	InProgress
 	Closed
+}
+
+class Proposal {
+	User author
+	string title
+	text	 description
+	User[] upVotes
+	ProposalMessage messages
+}
+
+class ProposalMessage {
+	User author
+	string message
 }
 ```
