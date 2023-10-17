@@ -1,3 +1,3 @@
 * [Home](./Home)
 * [Database](./Database)
-  * [Referendum](./DatabaseReferendum)
+  * [Referendum](./Database - Referendum)
